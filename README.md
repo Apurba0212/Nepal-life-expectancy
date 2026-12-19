@@ -5,7 +5,7 @@
 
 **Insight:** In 1952 Nepal and India had the same income and almost the same life expectancy. India pulled ahead in health first, then in wealth. But from 1977 to 2007 Nepal closed a 7.5-year life-expectancy gap to 0.9 years while India's income grew to 2.25× Nepal's. Nepal got healthier long before it got richer.
 
-- **Animated visualization (Observable):** PASTE-OBSERVABLE-LINK-HERE
+- **Animated visualization (Observable):** (https://observablehq.com/@apurba-acharya/nepals-climb-in-life-expectancy-1952-2007)
 - **Video presentation:** PASTE-YOUTUBE-LINK-HERE
 - **Report:** [REPORT.md](REPORT.md)
 
