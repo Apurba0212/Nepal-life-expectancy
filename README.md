@@ -5,8 +5,8 @@
 
 **Insight:** In 1952 Nepal and India had the same income and almost the same life expectancy. India pulled ahead in health first, then in wealth. But from 1977 to 2007 Nepal closed a 7.5-year life-expectancy gap to 0.9 years while India's income grew to 2.25× Nepal's. Nepal got healthier long before it got richer.
 
-- **Animated visualization (Observable):** https://observablehq.com/@apurba-acharya/nepals-climb-in-life-expectancy-1952-2007
-- **Video presentation:** TODO: paste YouTube (unlisted) link
+- **Animated visualization (Observable):** PASTE-OBSERVABLE-LINK-HERE
+- **Video presentation:** PASTE-YOUTUBE-LINK-HERE
 - **Report:** [REPORT.md](REPORT.md)
 
 ![Animation, 2007 frame](figures/animation_2007.png)
@@ -17,19 +17,19 @@
 data/
   gapminder_asia.csv        processed data used by both visualizations (33 countries × 12 years = 396 rows)
   summary_1952_2007.csv     1952→2007 change per country (used in the report)
-  raw/                      put the Kaggle CSV here (git-ignored)
 prep/
   prepare_data.py           cleaning + filtering script (reproduces the files in data/)
 altair/
-  static_charts.ipynb       three static Altair attempts (connected scatter, small multiples, two line charts)
+  static_charts.ipynb       three static Altair charts (connected scatter, small multiples, two line charts)
 observable/
-  observable_cells.js       the Observable notebook, cell by cell
-  chart_core.js             the D3 chart function
-  preview.html              standalone local preview running the same D3 code
-  nepal_observable_export.html   exported notebook (TODO)
+  nepal_observable_export.html   the Observable notebook, exported as HTML
+  chart_core.js             the D3 chart (keyed data join, transitions, trails, tooltips)
+  app_controls.js           play/pause button, year slider and comparison dropdown
+  observable_cells.js       the notebook's cells as plain text
+  preview.html              standalone page running the same D3 code (open in a browser)
 figures/                    PNGs of the static charts and animation frames used in the report
 REPORT.md                   project report
-VIDEO_SCRIPT.md             outline for the 3–5 minute video
+requirements.txt            Python packages needed to rerun the data prep and Altair notebook
 ```
 
 ## Reproducing
@@ -43,8 +43,7 @@ python prep/prepare_data.py
 cd altair && jupyter notebook static_charts.ipynb
 ```
 
-To view the animation locally, open `observable/preview.html` in a browser.
-To rebuild the Observable notebook, follow `observable/README.md`.
+To view the animation without Observable, open `observable/preview.html` in a browser.
 
 ## Data
 
